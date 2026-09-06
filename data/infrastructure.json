@@ -1,0 +1,7 @@
+{
+  "indore|ward 56": {"categories": {"Roads": {"deficit_score": 76, "asset_count": 42, "service_coverage_score": 54, "note": "Demo road-condition deficit"}}},
+  "indore|ward 12": {"categories": {"Water": {"deficit_score": 78, "asset_count": 31, "service_coverage_score": 49, "note": "Demo water-network deficit"}}},
+  "indore|ward 32": {"categories": {"Garbage": {"deficit_score": 68, "asset_count": 19, "service_coverage_score": 57, "note": "Demo waste-service deficit"}}},
+  "indore|ward 48": {"categories": {"Street Lighting": {"deficit_score": 73, "asset_count": 58, "service_coverage_score": 52, "note": "Demo street-light coverage deficit"}}},
+  "bhopal|ward 21": {"categories": {"Drainage": {"deficit_score": 88, "asset_count": 27, "service_coverage_score": 38, "note": "Demo drainage-capacity deficit"}}}
+}

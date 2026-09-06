@@ -1,0 +1,7 @@
+{
+  "indore|ward 56": {"deprivation_score": 48, "population_density_score": 72, "vulnerability_score": 55, "population_estimate": 78000, "source": "synthetic_demo_census"},
+  "indore|ward 12": {"deprivation_score": 66, "population_density_score": 68, "vulnerability_score": 71, "population_estimate": 69000, "source": "synthetic_demo_census"},
+  "indore|ward 32": {"deprivation_score": 58, "population_density_score": 61, "vulnerability_score": 63, "population_estimate": 61000, "source": "synthetic_demo_census"},
+  "indore|ward 48": {"deprivation_score": 52, "population_density_score": 75, "vulnerability_score": 60, "population_estimate": 82000, "source": "synthetic_demo_census"},
+  "bhopal|ward 21": {"deprivation_score": 74, "population_density_score": 70, "vulnerability_score": 76, "population_estimate": 73000, "source": "synthetic_demo_census"}
+}
