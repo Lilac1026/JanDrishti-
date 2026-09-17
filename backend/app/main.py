@@ -62,3 +62,4 @@ def docs_info():
 front = Path(__file__).resolve().parents[2] / "frontend"
 if front.exists():
     app.mount("/", StaticFiles(directory=front, html=True), name="frontend")
+    
