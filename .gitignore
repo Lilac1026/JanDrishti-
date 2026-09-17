@@ -54,4 +54,4 @@ build/
 *.pickle
 
 # PostgreSQL/Docker local data
-postgres_data/
+postgres_data/r
